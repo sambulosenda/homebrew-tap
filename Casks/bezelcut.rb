@@ -1,6 +1,6 @@
 cask "bezelcut" do
-  version "1.8.1"
-  sha256 "59c8324d241f086106929e95f47fb64ee7e26d947c28bc89730c9a6ca696cf16"
+  version "1.10.5"
+  sha256 "8f2af1ef1866f5ae6b7f17217ff45e1a88c6bc01dd3c8709eea283fe91777e6c"
 
   url "https://bezelcut.com/releases/Bezelcut-#{version}.dmg"
   name "Bezelcut"
